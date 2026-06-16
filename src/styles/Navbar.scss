@@ -1,0 +1,27 @@
+/* Navbar.scss */
+
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 60px;
+background: #7C3AED;
+color: white;
+}
+
+.logo {
+font-size: 1.5rem;
+font-weight: bold;
+}
+
+.nav-links {
+display: flex;
+list-style: none;
+gap: 20px;
+}
+
+.nav-links a {
+color: white;
+text-decoration: none;
+}
+

@@ -1,0 +1,90 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 60px;
+  background: #F8F5FF;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero h1 {
+  font-size: 4rem;
+}
+
+
+.hero span {
+  color: #7C3AED;
+}
+
+.hero h2 {
+  color: #A855F7;
+  margin: 20px 0;
+}
+
+.hero button {
+  background: #7C3AED;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 10px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 360px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-img {
+  width: 100%;
+  max-width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 24px 60px rgba(124, 58, 237, 0.18);
+}
+
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 24px;
+    gap: 40px;
+  }
+
+  .hero-content {
+    max-width: 700px;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+  }
+
+  .hero-image {
+    max-width: 320px;
+  }
+}
+.hero-links {
+  margin-top: 15px;
+  display: flex;
+  gap: 15px;
+}
+
+.hero-links a {
+  color: #7C3AED;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.hero-links a:hover {
+  text-decoration: underline;
+}
